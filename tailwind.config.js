@@ -1,0 +1,21 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          900: "#0f172a",
+          800: "#1e293b",
+        },
+        charcoal: {
+          700: "#374151",
+          800: "#1f2937",
+        }
+      }
+    },
+  },
+  plugins: [],
+};
