@@ -257,6 +257,53 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
+              {/* Side Project Banner - Music AI Genre Classifier (Streamlit) */}
+              <div className="bg-gradient-to-r from-indigo-950/50 to-slate-900/50 border border-indigo-800/50 rounded-xl p-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div className="flex items-start space-x-3">
+                  <div className="flex items-center space-x-1.5 px-2 py-1 bg-indigo-500/10 border border-indigo-500/30 rounded text-indigo-400 text-[10px] font-bold shrink-0 mt-0.5">
+                    <span className="w-1.5 h-1.5 bg-indigo-500 rounded-full animate-pulse"></span>
+                    <span>SIDE PROJECT</span>
+                  </div>
+                  <div className="space-y-1 text-left">
+                    <p className="text-sm font-bold text-white">음악 장르 예측 AI (Streamlit · librosa · RandomForest)</p>
+                    <p className="text-xs text-slate-400 font-light">
+                      WAV 파일을 업로드하면 librosa로 오디오 피처 57개를 추출해 RandomForest로 10개 장르를 예측하고, 멜스펙트로그램을 시각화하는 앱입니다.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2 shrink-0">
+                  <a
+                    href="https://ai-music-genre-app-cmezyyfb56br3gsg4stabv.streamlit.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-indigo-700 hover:bg-indigo-800 transition rounded text-xs font-bold flex items-center space-x-1.5 text-white"
+                  >
+                    <Terminal size={12} />
+                    <span>기본 버전</span>
+                    <ArrowRight size={12} />
+                  </a>
+                  <a
+                    href="https://ai-music-genre-app-dxnxzq6hnelhyk3mfnmd9t.streamlit.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-indigo-700 hover:bg-indigo-800 transition rounded text-xs font-bold flex items-center space-x-1.5 text-white"
+                  >
+                    <Terminal size={12} />
+                    <span>고급 버전</span>
+                    <ArrowRight size={12} />
+                  </a>
+                  <a
+                    href="https://github.com/jinyeong-731/ai-music-genre-app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-slate-900 hover:bg-slate-800 transition border border-slate-800 rounded text-xs font-bold flex items-center space-x-1.5 text-slate-300"
+                  >
+                    <Code size={12} />
+                    <span>소스코드</span>
+                  </a>
+                </div>
+              </div>
+
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
                 
                 {/* Control Panel */}
